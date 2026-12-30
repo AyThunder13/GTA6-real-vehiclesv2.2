@@ -1,7 +1,8 @@
 # GTA VI Real Vehicles Pack - Car Fix 2.2
 Patch notes, 30 December 2026
 
-For Real Vehicles Pack 1.0.0-wip on GTA VI 1.0.2.1. Inspired by Politohh
+For Real Vehicles Pack 1.0.0-wip on GTA VI 1.0.2.1. Inspired by Politohh.
+
 Works with Darner (v2026.12.27.01), LarpMoreBetter (LMB) 0.9.1 and Vodka. See "Supported versions".
 
 ## How to install
