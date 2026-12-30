@@ -5,6 +5,8 @@ For Real Vehicles Pack 1.0.0-wip on GTA VI 1.0.2.1. Inspired by Politohh.
 
 Works with Darner (v2026.12.27.01), LarpMoreBetter (LMB) 0.9.1 and Vodka. See "Supported versions".
 
+Latest Release: https://github.com/AyThunder13/GTA6-real-vehiclesv2.2/releases/tag/v2%2C2
+
 ## How to install
 1. Install the Real Vehicles Pack first, if you haven't already (install.bat does this and downloads about 3.7 GB).
 2. Extract this zip anywhere, or over your pack folder.
