@@ -43,7 +43,6 @@ The original pack only worked with Vodka. It now also works with **Darner**, **L
 - **LMB in a folder inside a folder:** if you unzipped LMB that way, the outer folder works as well.
 - **LMB 0.9.0 and newer:** LMB is found even if its first setup hasn't made bin\larp.exe yet.
 - **Clearer errors:** the installer now says if a path doesn't exist, if there is more than one launcher in the folder, or if LMB is missing files.
-- **The cars are the same as in 2.2.** If 2.2 already works for you, you don't need to update.
 
 
 ## New in 2.2
