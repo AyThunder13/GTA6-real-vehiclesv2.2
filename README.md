@@ -1,11 +1,8 @@
-# GTA VI Real Vehicles Pack - Car Fix 2.2
-Patch notes, 30 December 2026
+# GTA VI Real Vehicles Pack - Car Fix 2.3
+Patch notes, 31 December 2026
 
-For Real Vehicles Pack 1.0.0-wip on GTA VI 1.0.2.1. Inspired by Politohh.
-
-Works with Darner (v2026.12.27.01), LarpMoreBetter (LMB) 0.9.1 and Vodka. See "Supported versions".
-
-Latest Release: https://github.com/AyThunder13/GTA6-real-vehiclesv2.2/releases/tag/v2%2C2
+For Real Vehicles Pack 1.0.0-wip on GTA VI 1.0.2.1.
+Works with Darner (v2026.12.27.01), LarpMoreBetter (LMB) 0.9.1, Tequila v1.1.0 and Vodka. See "Supported versions".
 
 ## How to install
 1. Install the Real Vehicles Pack first, if you haven't already (install.bat does this and downloads about 3.7 GB).
@@ -21,18 +18,32 @@ Latest Release: https://github.com/AyThunder13/GTA6-real-vehiclesv2.2/releases/t
 | Darner | v2026.12.27.01, native PC version | Pack confirmed loading in game |
 | LarpMoreBetter (LMB) | 0.9.1 | Pack confirmed loading in game |
 | LarpMoreBetter (LMB) | 0.8.1 | Should work, not confirmed |
+| Tequila | v1.1.0, classic and native version | New in 2.3. Passed every test outside the game, not confirmed in game yet |
 | Vodka | 0.8.x and 0.9.0 or newer | Supported by the original pack, not tested with this fix |
 
 Other Darner and LMB versions may work but haven't been tried. LMB can update itself without renaming its folder, so check the version in README.txt inside it, not the folder name.
 
-## Darner and LMB support
-The original pack only worked with Vodka. It now also works with **Darner** and **LarpMoreBetter (LMB)**.
+## Darner, LMB and Tequila support
+The original pack only worked with Vodka. It now also works with **Darner**, **LarpMoreBetter (LMB)** and **Tequila**.
 
 - **install.bat** lets you pick your launcher, finds Darner's game folder and puts the pack's loader in the right place.
-- **Your other mods stay on.** On Darner, toggle.bat switches only this pack's loader.
+- **Your other mods stay on.** On Darner and Tequila, toggle.bat switches only this pack's loader.
 - **Kerosene:** the spawn list with the real car names is installed for Darner too, if you have Kerosene.
 - **Before installing on Darner:** put darner.exe in the game folder and start the game through it once.
-- fix-cars.bat and undo-car-fix.bat work with all three launchers.
+- **Tequila:** run tequila-launcher.exe and choose your game folder before you install the pack.
+- fix-cars.bat and undo-car-fix.bat work with every launcher.
+
+
+## New in 2.3
+- **Tequila v1.1.0 support:** install.bat, toggle.bat, uninstall.bat and the car fix now work with Tequila, in both its classic version and its native PC version.
+- **Kerosene on Tequila:** the spawn list with the real car names is installed there too, if you have Kerosene.
+- **Mods tab:** the pack shows up in Tequila's Mods tab as OpenSixLite.dll. Leave it on. Turning it off there, or with toggle.bat, brings back the stock cars.
+- **The cars are the same as in 2.2.** If your launcher already works, you don't need to update.
+- **Launcher not found:** the installer now finds LarpMoreBetter (LMB) when you paste the path to larp-launcher.exe. Before, it only accepted the folder. This works for Darner and Vodka too.
+- **LMB in a folder inside a folder:** if you unzipped LMB that way, the outer folder works as well.
+- **LMB 0.9.0 and newer:** LMB is found even if its first setup hasn't made bin\larp.exe yet.
+- **Clearer errors:** the installer now says if a path doesn't exist, if there is more than one launcher in the folder, or if LMB is missing files.
+- **The cars are the same as in 2.2.** If 2.2 already works for you, you don't need to update.
 
 
 ## New in 2.2
