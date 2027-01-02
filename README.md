@@ -83,14 +83,12 @@ If you run `install.bat` again later, run `fix-cars.bat` again too. Reinstalling
 - **No spawn menu:** cnf can't run Kerosene, so you can't pick the cars by name. Look for them in traffic and parked.
 - **After a cnf update:** every cnf build is a new folder, so run install.bat again for the new one.
 - **Slower start:** it can take up to a minute before the window shows up, because the pack is checked every time.
-- **The cars are the same as in 2.2.** If your launcher already works, you don't need to update.
 
 ### New in 2.3
 
 - **Tequila v1.1.0 support:** install.bat, toggle.bat, uninstall.bat and the car fix now work with Tequila, in both its classic version and its native PC version.
 - **Kerosene on Tequila:** the spawn list with the real car names is installed there too, if you have Kerosene.
 - **Mods tab:** the pack shows up in Tequila's Mods tab as `OpenSixLite.dll`. Leave it on. Turning it off there, or with toggle.bat, brings back the stock cars.
-- **The cars are the same as in 2.2.** If your launcher already works, you don't need to update.
 
 ### New in 2.2.1
 
@@ -98,7 +96,6 @@ If you run `install.bat` again later, run `fix-cars.bat` again too. Reinstalling
 - **LMB in a folder inside a folder:** if you unzipped LMB that way, the outer folder works as well.
 - **LMB 0.9.0 and newer:** LMB is found even if its first setup hasn't made `bin\larp.exe` yet.
 - **Clearer errors:** the installer now says if a path doesn't exist, if there is more than one launcher in the folder, or if LMB is missing files.
-- **The cars are the same as in 2.2.** If 2.2 already works for you, you don't need to update.
 
 See [PATCH-NOTES.md](PATCH-NOTES.md) for everything in every version, supported versions and known issues.
 
