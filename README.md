@@ -48,8 +48,6 @@ An experimental, work-in-progress **157 real-world vehicle replacement pack** fo
 | Motorcycles | 13 |
 | **Total** | **157** |
 
-👉 **[See the full list of all 157 vehicles and original mod author credits in VEHICLES.md](VEHICLES.md)**
-
 ---
 
 ## Car Fix 2.5
